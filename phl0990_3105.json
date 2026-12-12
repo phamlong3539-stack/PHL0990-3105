@@ -1,0 +1,19 @@
+{
+  "name": "PHL0990 Store",
+  "identifier": "com.phl0990.repo",
+  "sourceURL": "https://raw.githubusercontent.com/phamlong3539-stack/PHL0990-3105/main/phl0990_3105.json",
+  "apps": [
+    {
+      "name": "AIM NECK FFTH",
+      "bundleIdentifier": "com.phl0990.aimneckffth",
+      "developerName": "PHL0990",
+      "version": "1.0",
+      "versionDate": "2026-12-12T19:05:00+07:00",
+      "versionDescription": "Phiên bản V1",
+      "downloadURL": "https://github.com/phamlong3539-stack/PHL0990-3105/releases/download/V1/AIM.NECK.FFTH.3105",
+      "localizedDescription": "File cấu hình AIM NECK FFTH cho 3105",
+      "iconURL": "https://github.com/phamlong3539-stack/PHL0990-3105/releases/download/V1/Logo.JPG",
+      "size": 52428
+    }
+  ]
+}
